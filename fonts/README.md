@@ -1,0 +1,1 @@
+Vazirmatn variable font by Saber Rastikerdar, SIL Open Font License 1.1 (https://github.com/rastikerdar/vazirmatn).
