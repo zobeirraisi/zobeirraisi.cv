@@ -252,11 +252,15 @@
 <section id="contact">
   <h2>Contact</h2>
   <p>For collaborations, projects or student positions, email me with a few lines about what you have in mind.</p>
-  <p>Email: <a href="mailto:zobeir.raisi@cmu.ac.ir">zobeir.raisi@cmu.ac.ir</a><br>
+  <p>Email: <a class="em" data-u="contact" data-d="zobeirraisi.cv">contact [at] zobeirraisi.cv</a><br>
+    University email: <a href="mailto:zobeir.raisi@cmu.ac.ir">zobeir.raisi@cmu.ac.ir</a><br>
     Department of Electrical Engineering, Chabahar Maritime University, Chabahar, Iran</p>
 </section>
 </main>
 
 <footer>© 2026 Zobeir Raisi · <a href="fa/" lang="fa">نسخه فارسی</a></footer>
+<script>
+document.querySelectorAll('a.em').forEach(function(a){var e=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+e;a.textContent=e;});
+</script>
 </body>
 </html>

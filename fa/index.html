@@ -168,11 +168,15 @@
 
 <section id="contact">
   <h2>تماس</h2>
-  <p>ایمیل: <a href="mailto:zobeir.raisi@cmu.ac.ir" dir="ltr">zobeir.raisi@cmu.ac.ir</a><br>
+  <p>ایمیل: <a class="em" data-u="contact" data-d="zobeirraisi.cv" dir="ltr">contact [at] zobeirraisi.cv</a><br>
+    ایمیل دانشگاه: <a href="mailto:zobeir.raisi@cmu.ac.ir" dir="ltr">zobeir.raisi@cmu.ac.ir</a><br>
     گروه مهندسی برق، دانشگاه دریانوردی و علوم دریایی چابهار</p>
 </section>
 </main>
 
 <footer>© ۱۴۰۵ زبیر رئیسی · <a href="../" lang="en">English version</a></footer>
+<script>
+document.querySelectorAll('a.em').forEach(function(a){var e=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+e;a.textContent=e;});
+</script>
 </body>
 </html>
