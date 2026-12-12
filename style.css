@@ -81,3 +81,8 @@ nav .lang { color: var(--accent) !important; font-family: Vazirmatn, system-ui, 
 [dir="rtl"] .links2 a { margin-right: 0; margin-left: .8rem; }
 [dir="rtl"] .profiles a { margin-right: 0; margin-left: 1rem; }
 @media (max-width: 640px) { .news li { padding-left: 0; } .news li > span:first-child { position: static; display: block; } }
+
+/* v3: project figures */
+.card { overflow: hidden; }
+.card .thumb { display: block; width: calc(100% + 2.2rem); max-width: none; height: auto; aspect-ratio: 16 / 9;
+  object-fit: cover; margin: -1rem -1.1rem .8rem; border-bottom: 1px solid var(--line); background: var(--tag); }
