@@ -156,7 +156,7 @@
 
 <p class="foot">Updated December 2026 · current version at zobeirraisi.cv</p>
 <script>
-document.querySelectorAll('a.em').forEach(function(a){var e=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+e;a.textContent=e;});
+if(location.protocol!=='file:')document.querySelectorAll('a.em').forEach(function(a){var e=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+e;a.textContent=e;});
 </script>
 </body>
 </html>
