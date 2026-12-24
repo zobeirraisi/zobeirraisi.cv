@@ -13,7 +13,10 @@
 <link rel="canonical" href="https://zobeirraisi.cv/">
 <link rel="alternate" hreflang="en" href="https://zobeirraisi.cv/">
 <link rel="alternate" hreflang="fa" href="https://zobeirraisi.cv/fa/">
+<meta name="theme-color" content="#fdfdfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14171b" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Zobeir Raisi","honorificSuffix":"Ph.D.",
@@ -109,14 +112,16 @@
 <section id="projects">
   <h2>Selected projects</h2>
   <div class="cards">
-    <div class="card">
+    <div class="card lead">
       <img class="thumb" src="img/ptdr.jpg" alt="Sample images from the PTDR dataset: a historical Persian book, street signs and shop labels" width="800" height="450" loading="lazy">
+      <div>
       <h3>Persian text detection and recognition</h3>
       <p>PTDR benchmark of real and synthetic Persian scene and document text, and a Transformer recognizer with
         contextual position encoding for Persian text in the wild.</p>
       <p class="links2"><a href="https://doi.org/10.1007/s42979-025-04196-7">Paper</a>
         <a href="https://github.com/zobeirraisi/PTDR">Dataset</a>
         <a href="https://github.com/zobeirraisi/FATDR">FATDR code</a></p>
+      </div>
     </div>
     <div class="card">
       <img class="thumb" src="img/debris.jpg" alt="Benchmark video frames with floating debris boxes at a river mouth, a pier and underwater" width="800" height="450" loading="lazy">
@@ -152,7 +157,7 @@
         <a href="https://arxiv.org/abs/2006.04305">Review</a>
         <a href="https://github.com/zobeirraisi/occluded-text-detection-recognition">Code</a></p>
     </div>
-    <div class="card">
+    <div class="card wide">
       <h3>Industry projects (Waterloo)</h3>
       <p>Baseball analytics from smartphone cameras (Baltimore Orioles), camera calibration with master's students
         (Apple Canada), text reading and anomaly detection for assembly machines (ATS Automation).</p>
@@ -164,44 +169,108 @@
   <h2>Selected publications</h2>
   <p class="note">Full list on <a href="https://scholar.google.com/citations?user=Hl8Gd8sAAAAJ&amp;hl=en">Google Scholar</a>
     and <a href="https://orcid.org/0000-0002-1591-4492">ORCID</a>.</p>
-  <ol class="pubs" reversed>
-    <li><b>Open-vocabulary detection of floating marine debris in video: A held-out benchmark and practical guide.</b>
-      <u>Z. Raisi</u>. <i>Array</i>, 33, 101538, 2026.
-      <a href="https://doi.org/10.1016/j.array.2026.101538">DOI</a> <a href="https://github.com/zobeirraisi/zeroshot-marine-debris">Code</a></li>
-    <li><b>Protocol before progress: Leakage-aware evaluation of AIS-based vessel trajectory prediction.</b>
-      <u>Z. Raisi</u>, V. Nazarzehi Had. <i>Results in Engineering</i>, 32, 114381, 2026.
-      <a href="https://doi.org/10.1016/j.rineng.2026.114381">DOI</a> <a href="https://github.com/zobeirraisi/ais-protocol-audit">Code</a></li>
-    <li><b>GoldFormer: A texture-aware Vision Transformer-based algorithm for detecting near-identical images.</b>
-      <u>Z. Raisi</u>. <i>Algorithms</i>, 19, 530, 2026.
-      <a href="https://doi.org/10.3390/a19070530">DOI</a> <a href="https://github.com/zobeirraisi/GoldNet">Data</a></li>
-    <li><b>MVSegNet: A multi-scale attention-based segmentation algorithm for small and overlapping maritime vessels.</b>
-      <u>Z. Raisi</u>, V. Nazarzehi Had, R. Damani, E. Sarani. <i>Algorithms</i>, 19, 23, 2026.
-      <a href="https://doi.org/10.3390/a19010023">DOI</a></li>
-    <li><b>PTDR: A real-world and synthetic benchmark dataset for Persian scene and document text detection and recognition.</b>
-      <u>Z. Raisi</u>, V. Nazarzehi Had, E. Sarani, R. Damani. <i>SN Computer Science</i>, 6, 648, 2025.
-      <a href="https://doi.org/10.1007/s42979-025-04196-7">DOI</a> <a href="https://github.com/zobeirraisi/PTDR">Data</a></li>
-    <li><b>A Transformer-based approach with contextual position encoding for robust Persian text recognition in the wild.</b>
-      <u>Z. Raisi</u>, V. Nazarzehi. <i>Journal of AI and Data Mining</i>, 2024.
-      <a href="https://doi.org/10.22044/jadm.2024.14669.2569">DOI</a></li>
-    <li><b>Visual place recognition from end-to-end semantic scene text features.</b>
-      <u>Z. Raisi</u>, J. Zelek. <i>Frontiers in Robotics and AI</i>, 11, 1424883, 2024.
-      <a href="https://doi.org/10.3389/frobt.2024.1424883">DOI</a></li>
-    <li><b>Arbitrary shape text detection using Transformers.</b>
-      <u>Z. Raisi</u>, G. Younes, J. Zelek. <i>International Conference on Pattern Recognition (ICPR)</i>, 2022.
-      <a href="https://arxiv.org/abs/2202.11221">arXiv</a></li>
-    <li><b>Occluded text detection and recognition in the wild.</b>
-      <u>Z. Raisi</u>, J. Zelek. <i>Conference on Robots and Vision (CRV)</i>, 2022.
-      <a href="https://doi.org/10.1109/CRV55824.2022.00026">DOI</a> <span class="award">Best Computer Vision Paper</span></li>
-    <li><b>Transformer-based text detection in the wild.</b>
-      <u>Z. Raisi</u>, M. A. Naiel, G. Younes, S. Wardell, J. Zelek. <i>IEEE/CVF CVPR Workshops</i>, 3162–3171, 2021.
-      <a href="https://doi.org/10.1109/CVPRW53098.2021.00353">DOI</a></li>
-    <li><b>2LSPE: 2D learnable sinusoidal positional encoding using Transformer for scene text recognition.</b>
-      <u>Z. Raisi</u>, M. A. Naiel, G. Younes, S. Wardell, J. Zelek. <i>Conference on Robots and Vision (CRV)</i>, 2021.
-      <a href="https://doi.org/10.1109/CRV52889.2021.00024">DOI</a></li>
-    <li><b>Text detection and recognition in the wild: A review.</b>
-      <u>Z. Raisi</u>, M. A. Naiel, P. Fieguth, S. Wardell, J. Zelek. arXiv:2006.04305, 2020.
-      <a href="https://arxiv.org/abs/2006.04305">arXiv</a></li>
-  </ol>
+  <div class="year">
+    <h3>2026</h3>
+    <ol class="pubs">
+      <li class="pub">
+        <p class="t">Open-vocabulary detection of floating marine debris in video: A held-out benchmark and practical guide.</p>
+        <p class="a"><u>Z. Raisi</u>.</p>
+        <p class="v"><i>Array</i>, 33, 101538, 2026.</p>
+        <p class="l"><a href="https://doi.org/10.1016/j.array.2026.101538">DOI</a> <a href="https://github.com/zobeirraisi/zeroshot-marine-debris">Code</a></p>
+      </li>
+      <li class="pub">
+        <p class="t">Protocol before progress: Leakage-aware evaluation of AIS-based vessel trajectory prediction.</p>
+        <p class="a"><u>Z. Raisi</u>, V. Nazarzehi Had.</p>
+        <p class="v"><i>Results in Engineering</i>, 32, 114381, 2026.</p>
+        <p class="l"><a href="https://doi.org/10.1016/j.rineng.2026.114381">DOI</a> <a href="https://github.com/zobeirraisi/ais-protocol-audit">Code</a></p>
+      </li>
+      <li class="pub">
+        <p class="t">GoldFormer: A texture-aware Vision Transformer-based algorithm for detecting near-identical images.</p>
+        <p class="a"><u>Z. Raisi</u>.</p>
+        <p class="v"><i>Algorithms</i>, 19, 530, 2026.</p>
+        <p class="l"><a href="https://doi.org/10.3390/a19070530">DOI</a> <a href="https://github.com/zobeirraisi/GoldNet">Data</a></p>
+      </li>
+      <li class="pub">
+        <p class="t">MVSegNet: A multi-scale attention-based segmentation algorithm for small and overlapping maritime vessels.</p>
+        <p class="a"><u>Z. Raisi</u>, V. Nazarzehi Had, R. Damani, E. Sarani.</p>
+        <p class="v"><i>Algorithms</i>, 19, 23, 2026.</p>
+        <p class="l"><a href="https://doi.org/10.3390/a19010023">DOI</a></p>
+      </li>
+    </ol>
+  </div>
+  <div class="year">
+    <h3>2025</h3>
+    <ol class="pubs">
+      <li class="pub">
+        <p class="t">PTDR: A real-world and synthetic benchmark dataset for Persian scene and document text detection and recognition.</p>
+        <p class="a"><u>Z. Raisi</u>, V. Nazarzehi Had, E. Sarani, R. Damani.</p>
+        <p class="v"><i>SN Computer Science</i>, 6, 648, 2025.</p>
+        <p class="l"><a href="https://doi.org/10.1007/s42979-025-04196-7">DOI</a> <a href="https://github.com/zobeirraisi/PTDR">Data</a></p>
+      </li>
+    </ol>
+  </div>
+  <div class="year">
+    <h3>2024</h3>
+    <ol class="pubs">
+      <li class="pub">
+        <p class="t">A Transformer-based approach with contextual position encoding for robust Persian text recognition in the wild.</p>
+        <p class="a"><u>Z. Raisi</u>, V. Nazarzehi.</p>
+        <p class="v"><i>Journal of AI and Data Mining</i>, 2024.</p>
+        <p class="l"><a href="https://doi.org/10.22044/jadm.2024.14669.2569">DOI</a></p>
+      </li>
+      <li class="pub">
+        <p class="t">Visual place recognition from end-to-end semantic scene text features.</p>
+        <p class="a"><u>Z. Raisi</u>, J. Zelek.</p>
+        <p class="v"><i>Frontiers in Robotics and AI</i>, 11, 1424883, 2024.</p>
+        <p class="l"><a href="https://doi.org/10.3389/frobt.2024.1424883">DOI</a></p>
+      </li>
+    </ol>
+  </div>
+  <div class="year">
+    <h3>2022</h3>
+    <ol class="pubs">
+      <li class="pub">
+        <p class="t">Arbitrary shape text detection using Transformers.</p>
+        <p class="a"><u>Z. Raisi</u>, G. Younes, J. Zelek.</p>
+        <p class="v"><i>International Conference on Pattern Recognition (ICPR)</i>, 2022.</p>
+        <p class="l"><a href="https://arxiv.org/abs/2202.11221">arXiv</a></p>
+      </li>
+      <li class="pub">
+        <p class="t">Occluded text detection and recognition in the wild.</p>
+        <p class="a"><u>Z. Raisi</u>, J. Zelek.</p>
+        <p class="v"><i>Conference on Robots and Vision (CRV)</i>, 2022.</p>
+        <p class="l"><a href="https://doi.org/10.1109/CRV55824.2022.00026">DOI</a> <span class="award">Best Computer Vision Paper</span></p>
+      </li>
+    </ol>
+  </div>
+  <div class="year">
+    <h3>2021</h3>
+    <ol class="pubs">
+      <li class="pub">
+        <p class="t">Transformer-based text detection in the wild.</p>
+        <p class="a"><u>Z. Raisi</u>, M. A. Naiel, G. Younes, S. Wardell, J. Zelek.</p>
+        <p class="v"><i>IEEE/CVF CVPR Workshops</i>, 3162–3171, 2021.</p>
+        <p class="l"><a href="https://doi.org/10.1109/CVPRW53098.2021.00353">DOI</a></p>
+      </li>
+      <li class="pub">
+        <p class="t">2LSPE: 2D learnable sinusoidal positional encoding using Transformer for scene text recognition.</p>
+        <p class="a"><u>Z. Raisi</u>, M. A. Naiel, G. Younes, S. Wardell, J. Zelek.</p>
+        <p class="v"><i>Conference on Robots and Vision (CRV)</i>, 2021.</p>
+        <p class="l"><a href="https://doi.org/10.1109/CRV52889.2021.00024">DOI</a></p>
+      </li>
+    </ol>
+  </div>
+  <div class="year">
+    <h3>2020</h3>
+    <ol class="pubs">
+      <li class="pub">
+        <p class="t">Text detection and recognition in the wild: A review.</p>
+        <p class="a"><u>Z. Raisi</u>, M. A. Naiel, P. Fieguth, S. Wardell, J. Zelek.</p>
+        <p class="v">arXiv:2006.04305, 2020.</p>
+        <p class="l"><a href="https://arxiv.org/abs/2006.04305">arXiv</a></p>
+      </li>
+    </ol>
+  </div>
 </section>
 
 <section id="experience">
@@ -249,7 +318,7 @@
     circuits and instrumentation.</p>
 </section>
 
-<section id="contact">
+<section id="contact" class="contact">
   <h2>Contact</h2>
   <p>For collaborations, projects or student positions, email me with a few lines about what you have in mind.</p>
   <p>Email: <a class="em" data-u="contact" data-d="zobeirraisi.cv">contact [at] zobeirraisi.cv</a><br>

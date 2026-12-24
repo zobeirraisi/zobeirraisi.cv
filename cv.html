@@ -39,6 +39,12 @@
   .me { font-weight: 600; }
   .award { color: var(--award); font-weight: 600; font-size: 8.4pt; white-space: nowrap; }
   .foot { margin-top: 4mm; color: var(--muted); font-size: 8pt; }
+  /* phone: one column, so nothing runs off the screen (the PDF is not affected) */
+  @media screen and (max-width: 640px) {
+    body { padding: 6mm 5mm; font-size: 11pt; line-height: 1.5; }
+    header { display: block; } .contact { text-align: left; white-space: normal; margin-top: 3mm; font-size: 10.5pt; }
+    .row, .skills { grid-template-columns: 1fr; gap: 0; } .skills dd { margin-bottom: 1.5mm; }
+  }
 </style>
 </head>
 <body>
