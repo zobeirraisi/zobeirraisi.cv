@@ -27,6 +27,9 @@
  "knowsAbout":["Computer vision","Deep learning","Optical character recognition","Scene text detection and recognition","Persian OCR","Remote sensing","Ship detection","Image segmentation","Vision Transformers"],
  "sameAs":["https://scholar.google.com/citations?user=Hl8Gd8sAAAAJ","https://orcid.org/0000-0002-1591-4492","https://github.com/zobeirraisi","https://ca.linkedin.com/in/zobeir-raisi-20b19b94"]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Dataset", "name": "FruitLife", "description": "1,780 time-stamped photos of 48 fruits of eight species, from purchase to spoilage, with a spoilage stage for each photo.", "url": "https://doi.org/10.5281/zenodo.23859086", "creator": {"@type": "Person", "name": "Zobeir Raisi", "url": "https://zobeirraisi.cv/"}}, {"@type": "Dataset", "name": "PTDR", "description": "Real and synthetic Persian scene and document text, for detection and recognition.", "url": "https://github.com/zobeirraisi/PTDR", "creator": {"@type": "Person", "name": "Zobeir Raisi", "url": "https://zobeirraisi.cv/"}}, {"@type": "Dataset", "name": "GoldNet", "description": "2,127 smartphone photos of gold items, 1,044 authentic and 1,083 counterfeit, with trained models.", "url": "https://doi.org/10.5281/zenodo.21123708", "creator": {"@type": "Person", "name": "Zobeir Raisi", "url": "https://zobeirraisi.cv/"}}, {"@type": "Dataset", "name": "Marine debris in video", "description": "Ground truth and stored detections of seven open-vocabulary detectors, including a field test in Chabahar Bay.", "url": "https://doi.org/10.5281/zenodo.23533543", "creator": {"@type": "Person", "name": "Zobeir Raisi", "url": "https://zobeirraisi.cv/"}}, {"@type": "Dataset", "name": "AIS split manifests", "description": "Leakage-aware train and test splits for the Danish and US vessel tracking data, ready to use with your own model.", "url": "https://doi.org/10.5281/zenodo.22868234", "creator": {"@type": "Person", "name": "Zobeir Raisi", "url": "https://zobeirraisi.cv/"}}, {"@type": "Dataset", "name": "OCTT", "description": "Occluded version of Total-Text with character-level annotation, for detection, recognition and spotting.", "url": "https://doi.org/10.5281/zenodo.21124656", "creator": {"@type": "Person", "name": "Zobeir Raisi", "url": "https://zobeirraisi.cv/"}}]}
+</script>
 </head>
 <body>
 <header class="top">
@@ -35,6 +38,7 @@
     <span class="links">
       <a href="#work">Work with me</a>
       <a href="#projects">Projects</a>
+      <a href="#data">Data</a>
       <a href="#publications">Publications</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
@@ -166,120 +170,253 @@
   </div>
 </section>
 
+<section id="data">
+  <h2>Open data and code</h2>
+  <p class="note">Datasets and benchmarks you can download and compare against.</p>
+  <dl class="data">
+    <div><dt>FruitLife</dt><dd>1,780 time-stamped photos of 48 fruits of eight species, from purchase to spoilage, with a spoilage stage for each photo.<span class="links2"><a href="https://doi.org/10.5281/zenodo.23859086">Zenodo</a><a href="https://doi.org/10.1016/j.jafr.2026.103511">Paper</a></span></dd></div>
+    <div><dt>PTDR</dt><dd>Real and synthetic Persian scene and document text, for detection and recognition.<span class="links2"><a href="https://github.com/zobeirraisi/PTDR">GitHub</a><a href="https://doi.org/10.1007/s42979-025-04196-7">Paper</a></span></dd></div>
+    <div><dt>GoldNet</dt><dd>2,127 smartphone photos of gold items, 1,044 authentic and 1,083 counterfeit, with trained models.<span class="links2"><a href="https://doi.org/10.5281/zenodo.21123708">Zenodo</a><a href="https://github.com/zobeirraisi/GoldNet">GitHub</a><a href="https://doi.org/10.3390/a19070530">Paper</a></span></dd></div>
+    <div><dt>Marine debris in video</dt><dd>Ground truth and stored detections of seven open-vocabulary detectors, including a field test in Chabahar Bay.<span class="links2"><a href="https://doi.org/10.5281/zenodo.23533543">Zenodo</a><a href="https://github.com/zobeirraisi/zeroshot-marine-debris">GitHub</a><a href="https://doi.org/10.1016/j.array.2026.101538">Paper</a></span></dd></div>
+    <div><dt>AIS split manifests</dt><dd>Leakage-aware train and test splits for the Danish and US vessel tracking data, ready to use with your own model.<span class="links2"><a href="https://doi.org/10.5281/zenodo.22868234">Zenodo</a><a href="https://github.com/zobeirraisi/ais-protocol-audit">GitHub</a><a href="https://arxiv.org/abs/2609.25827">arXiv</a><a href="https://doi.org/10.1016/j.rineng.2026.114381">Paper</a></span></dd></div>
+    <div><dt>OCTT</dt><dd>Occluded version of Total-Text with character-level annotation, for detection, recognition and spotting.<span class="links2"><a href="https://doi.org/10.5281/zenodo.21124656">Zenodo</a><a href="https://github.com/zobeirraisi/occluded-text-detection-recognition">GitHub</a><a href="https://doi.org/10.1109/CRV55824.2022.00026">Paper</a></span></dd></div>
+  </dl>
+</section>
+
 <section id="publications">
   <h2>Selected publications</h2>
   <p class="note">Full list on <a href="https://scholar.google.com/citations?user=Hl8Gd8sAAAAJ&amp;hl=en">Google Scholar</a>
-    and <a href="https://orcid.org/0000-0002-1591-4492">ORCID</a>.</p>
+    and <a href="https://orcid.org/0000-0002-1591-4492">ORCID</a>. All entries below as one file:
+    <a href="publications.bib" download>publications.bib</a>.</p>
+  <div class="topics" role="group" aria-label="Filter publications by topic" hidden>
+    <button type="button" data-t="" aria-pressed="true">All</button>
+    <button type="button" data-t="text" aria-pressed="false">Text and OCR</button>
+    <button type="button" data-t="sea" aria-pressed="false">Maritime</button>
+    <button type="button" data-t="insp" aria-pressed="false">Visual inspection</button>
+  </div>
   <div class="year">
     <h3>2027</h3>
     <ol class="pubs">
-      <li class="pub">
+      <li class="pub" data-topic="insp">
         <p class="t">Image-based tracking of visual deterioration in eight fruit species under sun, shade and room storage.</p>
         <p class="a"><u>Z. Raisi</u>, M. S. Azarkhordad.</p>
         <p class="v"><i>Journal of Agriculture and Food Research</i>, 33, 103511, 2027.</p>
         <p class="l"><a href="https://doi.org/10.1016/j.jafr.2026.103511">DOI</a> <a href="https://doi.org/10.5281/zenodo.23859086">Data and code</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@article{raisi2027fruit,
+  author = {Raisi, Zobeir and Azarkhordad, Mohamed Sediq},
+  title = {Image-based tracking of visual deterioration in eight fruit species under sun, shade and room storage},
+  journal = {Journal of Agriculture and Food Research},
+  volume = {33},
+  pages = {103511},
+  year = {2027},
+  doi = {10.1016/j.jafr.2026.103511}
+}</pre></details>
       </li>
-      <li class="pub">
+      <li class="pub" data-topic="sea">
         <p class="t">Open-vocabulary detection of floating marine debris in video: A held-out benchmark and practical guide.</p>
         <p class="a"><u>Z. Raisi</u>.</p>
         <p class="v"><i>Array</i>, 33, 101538, 2027.</p>
         <p class="l"><a href="https://doi.org/10.1016/j.array.2026.101538">DOI</a> <a href="https://github.com/zobeirraisi/zeroshot-marine-debris">Code</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@article{raisi2027debris,
+  author = {Raisi, Zobeir},
+  title = {Open-vocabulary detection of floating marine debris in video: {A} held-out benchmark and practical guide},
+  journal = {Array},
+  volume = {33},
+  pages = {101538},
+  year = {2027},
+  doi = {10.1016/j.array.2026.101538}
+}</pre></details>
       </li>
     </ol>
   </div>
   <div class="year">
     <h3>2026</h3>
     <ol class="pubs">
-      <li class="pub">
+      <li class="pub" data-topic="sea">
         <p class="t">Protocol before progress: Leakage-aware evaluation of AIS-based vessel trajectory prediction.</p>
         <p class="a"><u>Z. Raisi</u>, V. Nazarzehi Had.</p>
         <p class="v"><i>Results in Engineering</i>, 32, 114381, 2026.</p>
         <p class="l"><a href="https://doi.org/10.1016/j.rineng.2026.114381">DOI</a> <a href="https://github.com/zobeirraisi/ais-protocol-audit">Code</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@article{raisi2026protocol,
+  author = {Raisi, Zobeir and Nazarzehi Had, Vali Mohammad},
+  title = {Protocol before progress: {L}eakage-aware evaluation of {AIS}-based vessel trajectory prediction},
+  journal = {Results in Engineering},
+  volume = {32},
+  pages = {114381},
+  year = {2026},
+  doi = {10.1016/j.rineng.2026.114381}
+}</pre></details>
       </li>
-      <li class="pub">
+      <li class="pub" data-topic="insp">
         <p class="t">GoldFormer: A texture-aware Vision Transformer-based algorithm for detecting near-identical images.</p>
         <p class="a"><u>Z. Raisi</u>.</p>
         <p class="v"><i>Algorithms</i>, 19, 530, 2026.</p>
         <p class="l"><a href="https://doi.org/10.3390/a19070530">DOI</a> <a href="https://github.com/zobeirraisi/GoldNet">Data</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@article{raisi2026goldformer,
+  author = {Raisi, Zobeir},
+  title = {{GoldFormer}: {A} texture-aware {V}ision {T}ransformer-based algorithm for detecting near-identical images},
+  journal = {Algorithms},
+  volume = {19},
+  number = {7},
+  pages = {530},
+  year = {2026},
+  doi = {10.3390/a19070530}
+}</pre></details>
       </li>
-      <li class="pub">
+      <li class="pub" data-topic="sea">
         <p class="t">MVSegNet: A multi-scale attention-based segmentation algorithm for small and overlapping maritime vessels.</p>
         <p class="a"><u>Z. Raisi</u>, V. Nazarzehi Had, R. Damani, E. Sarani.</p>
         <p class="v"><i>Algorithms</i>, 19, 23, 2026.</p>
         <p class="l"><a href="https://doi.org/10.3390/a19010023">DOI</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@article{raisi2026mvsegnet,
+  author = {Raisi, Zobeir and Nazarzehi Had, Vali Mohammad and Damani, Rasoul and Sarani, Esmaeil},
+  title = {{MVSegNet}: {A} multi-scale attention-based segmentation algorithm for small and overlapping maritime vessels},
+  journal = {Algorithms},
+  volume = {19},
+  number = {1},
+  pages = {23},
+  year = {2026},
+  doi = {10.3390/a19010023}
+}</pre></details>
       </li>
     </ol>
   </div>
   <div class="year">
     <h3>2025</h3>
     <ol class="pubs">
-      <li class="pub">
+      <li class="pub" data-topic="text">
         <p class="t">PTDR: A real-world and synthetic benchmark dataset for Persian scene and document text detection and recognition.</p>
         <p class="a"><u>Z. Raisi</u>, V. Nazarzehi Had, E. Sarani, R. Damani.</p>
         <p class="v"><i>SN Computer Science</i>, 6, 648, 2025.</p>
         <p class="l"><a href="https://doi.org/10.1007/s42979-025-04196-7">DOI</a> <a href="https://github.com/zobeirraisi/PTDR">Data</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@article{raisi2025ptdr,
+  author = {Raisi, Zobeir and Nazarzehi Had, Vali Mohammad and Sarani, Esmaeil and Damani, Rasoul},
+  title = {{PTDR}: {A} real-world and synthetic benchmark dataset for {P}ersian scene and document text detection and recognition},
+  journal = {SN Computer Science},
+  volume = {6},
+  number = {6},
+  pages = {648},
+  year = {2025},
+  doi = {10.1007/s42979-025-04196-7}
+}</pre></details>
       </li>
     </ol>
   </div>
   <div class="year">
     <h3>2024</h3>
     <ol class="pubs">
-      <li class="pub">
+      <li class="pub" data-topic="text">
         <p class="t">A Transformer-based approach with contextual position encoding for robust Persian text recognition in the wild.</p>
         <p class="a"><u>Z. Raisi</u>, V. Nazarzehi.</p>
         <p class="v"><i>Journal of AI and Data Mining</i>, 2024.</p>
         <p class="l"><a href="https://doi.org/10.22044/jadm.2024.14669.2569">DOI</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@article{raisi2024persian,
+  author = {Raisi, Zobeir and Nazarzehi, Vali Mohammad},
+  title = {A {T}ransformer-based approach with contextual position encoding for robust {P}ersian text recognition in the wild},
+  journal = {Journal of AI and Data Mining},
+  volume = {12},
+  number = {3},
+  year = {2024},
+  doi = {10.22044/jadm.2024.14669.2569}
+}</pre></details>
       </li>
-      <li class="pub">
+      <li class="pub" data-topic="text">
         <p class="t">Visual place recognition from end-to-end semantic scene text features.</p>
         <p class="a"><u>Z. Raisi</u>, J. Zelek.</p>
         <p class="v"><i>Frontiers in Robotics and AI</i>, 11, 1424883, 2024.</p>
         <p class="l"><a href="https://doi.org/10.3389/frobt.2024.1424883">DOI</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@article{raisi2024place,
+  author = {Raisi, Zobeir and Zelek, John},
+  title = {Visual place recognition from end-to-end semantic scene text features},
+  journal = {Frontiers in Robotics and AI},
+  volume = {11},
+  pages = {1424883},
+  year = {2024},
+  doi = {10.3389/frobt.2024.1424883}
+}</pre></details>
       </li>
     </ol>
   </div>
   <div class="year">
     <h3>2022</h3>
     <ol class="pubs">
-      <li class="pub">
+      <li class="pub" data-topic="text">
         <p class="t">Arbitrary shape text detection using Transformers.</p>
         <p class="a"><u>Z. Raisi</u>, G. Younes, J. Zelek.</p>
         <p class="v"><i>International Conference on Pattern Recognition (ICPR)</i>, 2022.</p>
         <p class="l"><a href="https://arxiv.org/abs/2202.11221">arXiv</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@inproceedings{raisi2022arbitrary,
+  author = {Raisi, Zobeir and Younes, Georges and Zelek, John},
+  title = {Arbitrary shape text detection using {T}ransformers},
+  booktitle = {International Conference on Pattern Recognition (ICPR)},
+  year = {2022},
+  eprint = {2202.11221},
+  archivePrefix = {arXiv}
+}</pre></details>
       </li>
-      <li class="pub">
+      <li class="pub" data-topic="text">
         <p class="t">Occluded text detection and recognition in the wild.</p>
         <p class="a"><u>Z. Raisi</u>, J. Zelek.</p>
         <p class="v"><i>Conference on Robots and Vision (CRV)</i>, 2022.</p>
         <p class="l"><a href="https://doi.org/10.1109/CRV55824.2022.00026">DOI</a> <span class="award">Best Computer Vision Paper</span></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@inproceedings{raisi2022occluded,
+  author = {Raisi, Zobeir and Zelek, John},
+  title = {Occluded text detection and recognition in the wild},
+  booktitle = {19th Conference on Robots and Vision (CRV)},
+  pages = {140--150},
+  year = {2022},
+  doi = {10.1109/CRV55824.2022.00026}
+}</pre></details>
       </li>
     </ol>
   </div>
   <div class="year">
     <h3>2021</h3>
     <ol class="pubs">
-      <li class="pub">
+      <li class="pub" data-topic="text">
         <p class="t">Transformer-based text detection in the wild.</p>
         <p class="a"><u>Z. Raisi</u>, M. A. Naiel, G. Younes, S. Wardell, J. Zelek.</p>
         <p class="v"><i>IEEE/CVF CVPR Workshops</i>, 3162–3171, 2021.</p>
         <p class="l"><a href="https://doi.org/10.1109/CVPRW53098.2021.00353">DOI</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@inproceedings{raisi2021transformer,
+  author = {Raisi, Zobeir and Naiel, Mohamed A. and Younes, Georges and Wardell, Steven and Zelek, John},
+  title = {Transformer-based text detection in the wild},
+  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)},
+  year = {2021},
+  doi = {10.1109/CVPRW53098.2021.00353}
+}</pre></details>
       </li>
-      <li class="pub">
+      <li class="pub" data-topic="text">
         <p class="t">2LSPE: 2D learnable sinusoidal positional encoding using Transformer for scene text recognition.</p>
         <p class="a"><u>Z. Raisi</u>, M. A. Naiel, G. Younes, S. Wardell, J. Zelek.</p>
         <p class="v"><i>Conference on Robots and Vision (CRV)</i>, 2021.</p>
         <p class="l"><a href="https://doi.org/10.1109/CRV52889.2021.00024">DOI</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@inproceedings{raisi20212lspe,
+  author = {Raisi, Zobeir and Naiel, Mohamed A. and Younes, Georges and Wardell, Steven and Zelek, John},
+  title = {{2LSPE}: {2D} learnable sinusoidal positional encoding using {T}ransformer for scene text recognition},
+  booktitle = {18th Conference on Robots and Vision (CRV)},
+  pages = {119--126},
+  year = {2021},
+  doi = {10.1109/CRV52889.2021.00024}
+}</pre></details>
       </li>
     </ol>
   </div>
   <div class="year">
     <h3>2020</h3>
     <ol class="pubs">
-      <li class="pub">
+      <li class="pub" data-topic="text">
         <p class="t">Text detection and recognition in the wild: A review.</p>
         <p class="a"><u>Z. Raisi</u>, M. A. Naiel, P. Fieguth, S. Wardell, J. Zelek.</p>
         <p class="v">arXiv:2006.04305, 2020.</p>
         <p class="l"><a href="https://arxiv.org/abs/2006.04305">arXiv</a></p>
+        <details class="bib"><summary>BibTeX</summary><pre>@misc{raisi2020review,
+  author = {Raisi, Zobeir and Naiel, Mohamed A. and Fieguth, Paul and Wardell, Steven and Zelek, John},
+  title = {Text detection and recognition in the wild: {A} review},
+  year = {2020},
+  eprint = {2006.04305},
+  archivePrefix = {arXiv}
+}</pre></details>
       </li>
     </ol>
   </div>
@@ -342,6 +479,22 @@
 <footer>© 2026 Zobeir Raisi · <a href="fa/" lang="fa">نسخه فارسی</a></footer>
 <script>
 document.querySelectorAll('a.em').forEach(function(a){var e=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+e;a.textContent=e;});
+(function(){
+  var box=document.querySelector('.topics'), buttons=box.querySelectorAll('button');
+  box.hidden=false;
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    buttons.forEach(function(x){x.setAttribute('aria-pressed',x===b);});
+    document.querySelectorAll('.pub').forEach(function(p){p.hidden=!!b.dataset.t&&p.dataset.topic!==b.dataset.t;});
+    document.querySelectorAll('.year').forEach(function(y){y.hidden=!y.querySelector('.pub:not([hidden])');});
+  });
+  if(navigator.clipboard) document.querySelectorAll('.bib').forEach(function(d){
+    var c=document.createElement('button'); c.type='button'; c.textContent='Copy';
+    c.addEventListener('click',function(){navigator.clipboard.writeText(d.querySelector('pre').textContent).then(function(){
+      c.textContent='Copied'; setTimeout(function(){c.textContent='Copy';},1500);});});
+    d.appendChild(c);
+  });
+})();
 </script>
 </body>
 </html>
